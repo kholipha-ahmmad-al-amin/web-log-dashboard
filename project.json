@@ -1,0 +1,7 @@
+{
+  "name": "web-log-dashboard",
+  "title": "Web Log Dashboard",
+  "kind": "web",
+  "index": 193,
+  "description": "A functional browser based web log dashboard project with interactive inputs and visible calculated results."
+}
